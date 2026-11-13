@@ -8,7 +8,7 @@ const whatsappNumber = sanitizePhoneDigits(envPhone, '60178478597');
 
 export const site = {
   name: 'CappyTheDev', location: 'Miri, Sarawak', phone: '017 847 8597',
-  description: 'Websites, portfolios, ATS-friendly resumes, and food photo editing in Miri, Sarawak. Websites from RM129.'
+  description: 'Websites, portfolios, ATS-friendly resumes, and food photo editing in Miri, Sarawak. Websites and portfolios from RM179, with free basic SEO included in every package.'
 };
 export function enquiryUrl(name = '', price) {
   const safeName = sanitizePlainText(name, 80);
@@ -18,25 +18,25 @@ export function enquiryUrl(name = '', price) {
 }
 export const services = [
   {
-    id:'websites', title:'Websites', label:'Websites for local businesses.', short:'Fast, clean sites from RM129.',
-    description:'Mobile-ready websites for shops, cafés, and small businesses.',
-    from:129, color:'butter', icon:'code', artwork:'/artwork/websites.webp', sheet:'/artwork/web-price.webp',
+    id:'websites', title:'Websites', label:'Websites for local businesses.', short:'From RM179. Free basic SEO included.',
+    description:'Mobile-ready websites for shops, cafés, and small businesses. Free basic SEO included in every package.',
+    from:179, color:'butter', icon:'code', artwork:'/artwork/websites.webp', sheet:'/artwork/web-price.webp',
     packages:[
-      {name:'Kitty Starter',price:129,description:'Clean 1-page site to get online fast.',features:['1-page responsive website','Business details, services & contact','WhatsApp enquiry button','1 revision round','48-hour turnaround after materials received']},
-      {name:'Mochi Business',price:299,description:'Multi-page site for growing businesses.',features:['Up to 4 responsive pages','Custom branding & layout','Service/product showcase + enquiry','Basic SEO setup','2 revision rounds']},
-      {name:'Tora Pro',price:599,description:'Full custom site for established brands.',features:['Up to 6 responsive pages','Custom styling & motion','SEO, analytics & CMS setup','3 revision rounds']}
+      {name:'Kitty Starter',price:179,description:'Clean 1-page site to get online fast.',features:['Free basic SEO setup','1-page responsive website','Business details, services & contact','WhatsApp enquiry button','1 revision round','48-hour turnaround after materials received']},
+      {name:'Mochi Business',price:299,description:'Multi-page site for growing businesses.',features:['Up to 4 responsive pages','Custom branding & layout','Service/product showcase + enquiry','Free basic SEO setup','2 revision rounds']},
+      {name:'Tora Pro',price:599,description:'Full custom site for established brands.',features:['Up to 6 responsive pages','Custom styling & motion','Free basic SEO setup','Analytics & CMS setup','3 revision rounds']}
     ],
     addons:[['Extra page','RM40'],['Bilingual (BM / EN)','RM50'],['Extra revision','RM30'],['Domain setup help','RM40'],['Maintenance','RM30–RM80 / month']],
     note:'Domain and hosting billed separately. 48-hour turnaround on Kitty Starter once materials are ready.'
   },
   {
     id:'portfolios', title:'Portfolios', label:'Personal sites that show your work.', short:'For devs, designers & grads.',
-    description:'Personal websites for developers, designers, and graduates.',
-    from:149, color:'pink', icon:'star', artwork:'/artwork/portfolios.webp', sheet:'/artwork/portfolio-price.webp',
+    description:'Personal websites for developers, designers, and graduates. From RM179 with free basic SEO in every package.',
+    from:179, color:'pink', icon:'star', artwork:'/artwork/portfolios.webp', sheet:'/artwork/portfolio-price.webp',
     packages:[
-      {name:'Purr-folio Starter',price:149,description:'1-page portfolio for grads and juniors.',features:['1-page responsive site','Skills & tech stack section','Up to 3 featured projects','CV download & contact links','1 revision round']},
-      {name:'Whisker Creator',price:249,description:'Multi-page portfolio for devs and designers.',features:['Up to 3 responsive pages','Up to 6 project showcases','Custom dark or light theme','Smooth motion & basic SEO','2 revision rounds']},
-      {name:'Neko Signature',price:449,description:'Full custom portfolio for senior pros and freelancers.',features:['Up to 5 responsive pages','Custom animations & interactions','Detailed case study layouts','Custom domain setup included','3 revision rounds']}
+      {name:'Purr-folio Starter',price:179,description:'1-page portfolio for grads and juniors.',features:['Free basic SEO setup','1-page responsive site','Skills & tech stack section','Up to 3 featured projects','CV download & contact links','1 revision round']},
+      {name:'Whisker Creator',price:249,description:'Multi-page portfolio for devs and designers.',features:['Up to 3 responsive pages','Up to 6 project showcases','Custom dark or light theme','Smooth motion','Free basic SEO setup','2 revision rounds']},
+      {name:'Neko Signature',price:449,description:'Full custom portfolio for senior pros and freelancers.',features:['Free basic SEO setup','Up to 5 responsive pages','Custom animations & interactions','Detailed case study layouts','Custom domain setup included','3 revision rounds']}
     ],
     addons:[['Resume + Portfolio bundle','RM35'],['Extra project case study','RM35'],['Interactive motion upgrade','RM60'],['Custom domain setup','RM40'],['Content / project update','RM25 / update']],
     note:'Send your CV and project links (GitHub, Figma, or screenshots). Domain and hosting billed separately. Turnaround: 2–4 days.'
@@ -66,6 +66,7 @@ export const services = [
   }
 ];
 export const faqs = [
+  ['Is SEO included?', 'Yes. Every website and portfolio package includes free basic SEO: page titles, meta descriptions, a sitemap, and indexing setup. Search rankings are not guaranteed.'],
   ['How do we get started?', 'Message me on WhatsApp with what you need. We’ll confirm the package, price, and timeline before starting.'],
   ['Do I need to be in Miri?', 'No. I’m based in Miri, Sarawak, and work with clients anywhere via WhatsApp.'],
   ['How fast is turnaround?', 'Kitty Starter takes 48 hours once materials are ready. Resumes and food photos take 1–3 days. Multi-page sites take 2–5 days.'],

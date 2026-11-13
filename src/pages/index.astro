@@ -90,8 +90,8 @@ import {showcase} from '../data/showcase';
         {showcase.map((clip,i)=><div id={`showcase-copy-${clip.id}`} data-showcase-copy={clip.id} hidden={i!==0}><h3>{clip.title}</h3><p>{clip.description}</p></div>)}
       </div>
     </div>
-    <div class="artwork-heading"><h3>Service posters</h3><span>Click any poster to view full size.</span></div>
-    <div class="artwork-gallery">{services.map(service=><a class="artwork-card" href={service.artwork} data-poster-src={service.artwork} data-poster-title={`${service.title} — Studio poster`}><div class="artwork-image"><img src={service.artwork} alt={`${service.title} service artwork with cat characters and package overview`} width="1200" height="800" loading="lazy" decoding="async"/></div><span>{service.title}<Icon name="diagonal"/></span></a>)}</div>
+    <div class="artwork-heading"><h3>Service posters</h3><span>Tap or click a poster to take a closer look.</span></div>
+    <div class="artwork-gallery">{services.map(service=><a class="artwork-card" href={service.artwork} data-poster-src={service.artwork} data-poster-title={`${service.title} — Studio poster`}><div class="artwork-image"><img src={service.artwork} alt={`${service.title} professional service poster with pricing and package overview`} width="1086" height="1448" loading="lazy" decoding="async"/></div><span>{service.title}<Icon name="diagonal"/></span></a>)}</div>
   </section>
 
   <CosmicMemeVault/>
@@ -100,7 +100,7 @@ import {showcase} from '../data/showcase';
     <div class="section-heading"><div><span class="section-kicker">Pricing</span><h2 id="pricing-title">Simple, upfront<br/>packages<span class="coral-text">.</span></h2></div><div><p>Pick a package and message me on WhatsApp.</p></div></div>
     <div class="pricing-tabs" role="tablist" aria-label="Service pricing">{services.map((service,i)=><button id={`pricing-tab-${service.id}`} role="tab" aria-selected={i===0?'true':'false'} aria-controls={`pricing-${service.id}`} tabindex={i===0?0:-1} data-service-tab={service.id}><Icon name={service.icon}/>{service.title}<span class="tab-from">from RM{service.from}</span></button>)}</div>
     {services.map((service,i)=><div class="pricing-panel" id={`pricing-${service.id}`} role="tabpanel" aria-labelledby={`pricing-tab-${service.id}`} hidden={i!==0}>
-      <div class="pricing-intro"><h3>{service.label}</h3>{service.id!=='websites'&&<p>{service.description}</p>}</div>
+      <div class="pricing-intro"><h3>{service.label}</h3><p>{service.description}</p></div>
       <div class="package-grid">{service.packages.map((pkg,j)=><article class:list={['package',j===1&&'package-featured']}><div class="package-meta"><span>{j===0?'Starter':j===1?'Popular':'Complete'}</span><Icon name={j===2?'star':'paw'}/></div><h4>{pkg.name}</h4><p class="package-description">{pkg.description}</p><div class="package-price"><span>RM</span>{pkg.price}<small>/ package</small></div><a class:list={['button',j===1?'button-dark':'button-outline']} href={enquiryUrl(pkg.name,pkg.price)} target="_blank" rel="noopener noreferrer">Enquire on WhatsApp<Icon name="diagonal"/></a><ul>{pkg.features.map(feature=><li><Icon name="check"/>{feature}</li>)}</ul></article>)}</div>
       {service.addons.length>0 && <div class="addons"><div class="addons-header"><span class="addons-title"><span class="addons-badge" aria-hidden="true"><Icon name="star"/></span><span><strong>Optional add-ons</strong><small>Extra pages, setup &amp; updates</small></span></span><span class="addons-tag"><Icon name="paw"/> Add-ons</span></div><div class="addons-table-wrap"><table class="addons-table addon-list" aria-label={`${service.title} optional add-ons`}><thead><tr><th scope="col">Add-on</th><th scope="col">Price</th></tr></thead><tbody>{service.addons.map(([label,price],idx)=>{const [amount,unit]=price.includes('/')?price.split('/').map(s=>s.trim()):price.endsWith(' each')?[price.slice(0,-5),'each']:[price,''];return <tr><th scope="row"><span class="addon-index" aria-hidden="true">0{idx+1}</span><span class="addon-name">{label}</span></th><td><div class="addon-price-box"><strong class="addon-price-pill">{amount.replaceAll('–',' – ')}</strong>{unit && <small class="addon-price-sub">{unit.replace(',',' ·')}</small>}</div></td></tr>;})}</tbody></table></div></div>}
       <div class="pricing-footnote"><p>{service.note.replaceAll('–',' to ')}</p><a class="sheet-link" href={service.sheet} data-poster-src={service.sheet} data-poster-title={`${service.title} — Price sheet`}>View price sheet <Icon name="diagonal"/></a></div>
@@ -120,7 +120,7 @@ import {showcase} from '../data/showcase';
           <a class="about-postcard" href="/artwork/about.webp" data-poster-src="/artwork/about.webp" data-poster-title="About Cappy — Studio postcard" aria-label="View full-size About Cappy studio poster">
             <span class="about-tape" aria-hidden="true"></span>
             <div class="about-postcard-frame">
-              <img src="/artwork/about.webp" alt="CappyTheDev about-me artwork: a friendly cat at a laptop with notes about website design, resumes and food visuals in Miri" width="1200" height="800" loading="lazy" decoding="async"/>
+              <img src="/artwork/about.webp" alt="CappyTheDev studio services in Miri: websites and portfolios from RM179 with free basic SEO, resumes and food visuals" width="1086" height="1448" loading="lazy" decoding="async"/>
             </div>
             <div class="about-postcard-caption">
               <span><Icon name="paw"/> Studio desk notes &amp; services</span>
@@ -184,5 +184,5 @@ import {showcase} from '../data/showcase';
   </section>
 
   <dialog id="video-dialog" aria-labelledby="video-dialog-title"><div class="dialog-top"><h2 id="video-dialog-title">Video preview</h2><button class="dialog-close" aria-label="Close video">×</button></div><video id="dialog-video" controls playsinline preload="metadata"></video><p class="dialog-note">Your local preview is only visible on this device. To publish a showcase, add your video to the site’s video folder.</p></dialog>
-  <dialog id="poster-dialog" class="poster-dialog" aria-labelledby="poster-dialog-title"><div class="dialog-top"><h2 id="poster-dialog-title">Studio poster</h2><button type="button" class="dialog-close" aria-label="Close poster">×</button></div><div class="poster-dialog-body"><img id="dialog-poster" alt="" width="1536" height="1024" decoding="async"/></div></dialog>
+  <dialog id="poster-dialog" class="poster-dialog" aria-labelledby="poster-dialog-title"><div class="dialog-top"><h2 id="poster-dialog-title">Studio poster</h2><button type="button" class="dialog-close" aria-label="Close poster">×</button></div><div class="poster-dialog-body"><img id="dialog-poster" alt="" width="1086" height="1448" decoding="async"/></div><a id="poster-original" class="poster-original" target="_blank" rel="noopener noreferrer">Open full size <Icon name="diagonal"/></a></dialog>
 </Base>

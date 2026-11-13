@@ -69,9 +69,6 @@ export function createChoreography(listen:Listen) {
       textSplits.push(split);
       gsap.from(split.words,{yPercent:65,rotation:5,autoAlpha:0,duration:.85,stagger:.055,ease:'power3.out',scrollTrigger:{trigger:heading,start:'top 94%',toggleActions:'play none none reverse'}});
     });
-    document.querySelectorAll<HTMLElement>('.artwork-image img,.about-postcard img').forEach(image=>{
-      gsap.fromTo(image,{yPercent:-5,scale:1.12},{yPercent:5,scale:1.12,ease:'none',scrollTrigger:{trigger:image.parentElement,start:'top bottom',end:'bottom top',scrub:true}});
-    });
     document.querySelectorAll<HTMLElement>('.pricing-panel').forEach(panel=>{
       const reveal=gsap.timeline({paused:true}).from(panel.querySelectorAll('.package'),{y:70,rotation:3,scale:.94,autoAlpha:0,duration:.85,stagger:.13,ease:'power3.out',immediateRender:false,clearProps:'transform,opacity,visibility'});
       ScrollTrigger.create({trigger:'.pricing-tabs',start:'top 85%',once:true,onEnter:()=>{if(!panel.hidden)reveal.play();}});

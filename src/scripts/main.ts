@@ -286,6 +286,7 @@ function mountPage() {
 
   const posterDialog=document.querySelector<HTMLDialogElement>('#poster-dialog');
   const posterImg=document.querySelector<HTMLImageElement>('#dialog-poster');
+  const posterOriginal=document.querySelector<HTMLAnchorElement>('#poster-original');
   let posterOpener:HTMLElement|undefined;
   function openPoster(src:string,title:string,opener:HTMLElement){
     if(!posterDialog||!posterImg||!isAllowedArtworkSource(src))return;
@@ -294,6 +295,7 @@ function mountPage() {
     document.getElementById('poster-dialog-title')!.textContent=safeTitle;
     posterImg.src=src;
     posterImg.alt=safeTitle;
+    if(posterOriginal)posterOriginal.href=src;
     posterDialog.showModal();
     lenis?.stop();
   }
@@ -309,6 +311,7 @@ function mountPage() {
     listen(posterDialog,'click',(e)=>{if(e.target===posterDialog){const rect=posterDialog.getBoundingClientRect();const m=e as MouseEvent;if(m.clientX<rect.left||m.clientX>rect.right||m.clientY<rect.top||m.clientY>rect.bottom)posterDialog.close();}});
     listen(posterDialog,'close',()=>{
       posterImg.removeAttribute('src');
+      posterOriginal?.removeAttribute('href');
       lenis?.start();
       posterOpener?.focus();
     });

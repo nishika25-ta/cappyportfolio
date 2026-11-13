@@ -5,7 +5,7 @@ import { deepFreeze } from '../scripts/security.mjs';
 export const showcase = [
   {
     id: 'websites',
-    label: 'Kitty Starter · RM129',
+    label: 'Kitty Starter · RM179',
     title: 'Littleweb — Single-page starter site.',
     description: 'Single-page site with services, pricing, and direct WhatsApp enquiry. Built in 48 hours.',
     src: '/videos/kitty-starter.mp4',

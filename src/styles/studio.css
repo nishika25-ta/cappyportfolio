@@ -54,7 +54,8 @@
 .work-section .artwork-heading{margin-top:70px}
 .work-section .artwork-heading>span{color:#d2e4df}
 .work-section .artwork-gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.work-section .artwork-image{border:1px solid #fbf8ed40;border-radius:17px}
+.work-section .artwork-image{border:1px solid #fbf8ed40;border-radius:17px;aspect-ratio:3/4}
+.work-section .artwork-card:hover img,.work-section .artwork-card:focus-visible img{scale:1}
 .work-section .artwork-card>span{padding:4px 2px;font-size:13px}
 .work-section .private-examples{color:var(--ink);background:var(--butter);border-radius:24px;margin-top:40px}
 .work-section :focus-visible{outline-color:var(--butter)}
@@ -198,10 +199,17 @@
 .contact-cat-badge{display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:5px 12px;border:1.5px solid var(--ink);border-radius:99px;background:var(--paper);font-size:10.5px;font-weight:700;letter-spacing:.03em;color:var(--ink);box-shadow:2px 2px 0 var(--ink)}
 .contact-cat-badge .icon{width:13px;height:13px;color:#b65442}
 .poster-dialog{padding:20px 22px 22px;border:2px solid var(--ink);border-radius:26px;background:var(--paper);width:min(1060px,94vw);max-height:92dvh;box-shadow:0 24px 60px #00000045,6px 8px 0 var(--ink);overflow:hidden}
+.poster-dialog[open]{display:flex;flex-direction:column;gap:10px}
+.poster-dialog .dialog-top{flex-shrink:0}
+.poster-dialog .dialog-top h2{min-width:0;overflow-wrap:anywhere}
+.poster-dialog .dialog-close{flex-shrink:0;min-width:44px;min-height:44px}
+.poster-dialog .poster-dialog-body{min-height:0;flex-shrink:1}
+.poster-original{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;flex-shrink:0;text-decoration:underline;font-weight:600}
+.poster-original .icon{width:18px;height:18px}
 .poster-dialog .dialog-top{margin-bottom:14px;padding-bottom:12px;border-bottom:1.5px dashed #25282035}
 .poster-dialog .dialog-close{background:var(--butter);border:1.5px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font-weight:700;display:grid;place-items:center}
 .poster-dialog-body{display:flex;align-items:center;justify-content:center;max-height:calc(92dvh - 96px);overflow:auto;border-radius:16px;background:#f3efe0;border:1px solid #25282025;padding:8px}
-#dialog-poster{width:auto;height:auto;max-width:100%;max-height:calc(92dvh - 116px);object-fit:contain;border-radius:12px;display:block}
+#dialog-poster{width:auto;height:auto;max-width:100%;max-height:calc(92dvh - 190px);object-fit:contain;border-radius:12px;display:block}
 
 @media(hover:hover){
  .hero-actions .button:hover{translate:0 -4px;box-shadow:0 8px 0 #25282025}
@@ -283,7 +291,7 @@
  .poster-dialog{padding:14px 14px 16px;border-radius:20px;width:95vw}
  .poster-dialog .dialog-top{margin-bottom:10px;padding-bottom:10px}
  .poster-dialog-body{padding:4px;max-height:calc(90dvh - 80px)}
- #dialog-poster{max-height:calc(90dvh - 92px);border-radius:9px}
+ #dialog-poster{max-height:calc(90dvh - 170px);border-radius:9px}
  .about-section{padding-block:55px}
  .about-card{border-radius:24px;box-shadow:5px 7px 0 #2528201e}
  .about-card-topbar{padding:11px 16px;font-size:8.5px;gap:10px}
