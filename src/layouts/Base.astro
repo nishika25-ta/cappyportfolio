@@ -17,7 +17,7 @@ import '../styles/hero-poster.css';
 import '../styles/creative-universe.css';
 import '../styles/cosmic-memes.css';
 interface Props { title?: string; description?: string; }
-const {title='Websites & portfolios from RM179 with free basic SEO',description=site.description}=Astro.props;
+const {title='Websites from RM249 & portfolios from RM179 with free basic SEO',description=site.description}=Astro.props;
 const safeTitle=sanitizePlainText(title,120);
 const safeDescription=sanitizePlainText(description,300);
 const siteUrl=sanitizeSiteUrl(import.meta.env.SITE_URL);
