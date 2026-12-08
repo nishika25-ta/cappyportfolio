@@ -14,7 +14,7 @@ export const showcase = [
   },
   {
     id: 'business',
-    label: 'Mochi Business · RM299',
+    label: 'Mochi Business · RM329',
     title: 'Fieldday — Food & café ordering site.',
     description: 'Multi-page site with menu filtering, dish showcases, and order flow for cafés and shops.',
     src: '/videos/mochi-business.mp4',
@@ -23,7 +23,7 @@ export const showcase = [
   },
   {
     id: 'pro',
-    label: 'Tora Pro · RM599',
+    label: 'Tora Pro · RM549',
     title: 'Serein — Custom resort & observatory site.',
     description: 'Custom multi-page site with interactive map hotspots, smooth motion, and tailored layout.',
     src: '/videos/tora-pro.mp4',

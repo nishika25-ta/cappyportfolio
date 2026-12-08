@@ -40,7 +40,7 @@ const csp="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inlin
     <meta property="og:title" content={`${safeTitle} | CappyTheDev`}/><meta property="og:description" content={safeDescription}/><meta property="og:type" content="website"/>
     <meta property="og:image" content={siteUrl ? new URL('/og.png',siteUrl).href : '/og.png'}/>{canonical && <meta property="og:url" content={canonical}/>}
     <meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={`${safeTitle} | CappyTheDev`}/><meta name="twitter:description" content={safeDescription}/><meta name="twitter:image" content={siteUrl ? new URL('/og.png',siteUrl).href : '/og.png'}/>
-    <script type="application/ld+json" set:html={safeJsonLd({'@context':'https://schema.org','@type':'ProfessionalService',name:site.name,description:site.description,telephone:'+60178478597',address:{'@type':'PostalAddress',addressLocality:'Miri',addressRegion:'Sarawak',addressCountry:'MY'},...(siteUrl?{url:siteUrl}:{}),priceRange:'RM15–RM599',areaServed:'MY'})}/>
+    <script type="application/ld+json" set:html={safeJsonLd({'@context':'https://schema.org','@type':'ProfessionalService',name:site.name,description:site.description,telephone:'+60178478597',address:{'@type':'PostalAddress',addressLocality:'Miri',addressRegion:'Sarawak',addressCountry:'MY'},...(siteUrl?{url:siteUrl}:{}),priceRange:'RM15–RM549',areaServed:'MY'})}/>
     <ClientRouter/>
   </head>
   <body id="top">

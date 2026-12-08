@@ -14,7 +14,7 @@ try {
   await page.goto(base,{waitUntil:'networkidle'});
   await page.locator('.hero-button[href="#pricing"]').waitFor();
   await page.screenshot({path:`${output}/desktop-home.png`,fullPage:true});
-  for(const [id,prices] of [['websites',['249','299','599']],['resumes',['19','49','89']],['food',['15','39','79']]]){
+  for(const [id,prices] of [['websites',['249','329','549']],['resumes',['19','49','89']],['food',['15','39','79']]]){
     await page.locator(`[data-service-tab="${id}"]`).click();
     assert.equal(await page.locator('.pricing-panel:visible').count(),1);
     assert.equal(await page.locator(`#pricing-${id}`).isVisible(),true);

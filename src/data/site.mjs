@@ -23,8 +23,8 @@ export const services = [
     from:249, color:'butter', icon:'code', artwork:'/artwork/websites.webp', sheet:'/artwork/web-price.webp',
     packages:[
       {name:'Kitty Starter',price:249,description:'Clean 1-page site to get online fast.',features:['Free basic SEO setup','1-page responsive website','Business details, services & contact','WhatsApp enquiry button','1 revision round','48-hour turnaround after materials received']},
-      {name:'Mochi Business',price:299,description:'Multi-page site for growing businesses.',features:['Up to 4 responsive pages','Custom branding & layout','Service/product showcase + enquiry','Free basic SEO setup','2 revision rounds']},
-      {name:'Tora Pro',price:599,description:'Full custom site for established brands.',features:['Up to 6 responsive pages','Custom styling & motion','Free basic SEO setup','Analytics & CMS setup','3 revision rounds']}
+      {name:'Mochi Business',price:329,description:'Multi-page site for growing businesses.',features:['Up to 4 responsive pages','Custom branding & layout','Service/product showcase + enquiry','Free basic SEO setup','2 revision rounds']},
+      {name:'Tora Pro',price:549,description:'Full custom site for established brands.',features:['Up to 6 responsive pages','Custom styling & motion','Free basic SEO setup','Analytics & CMS setup','3 revision rounds']}
     ],
     addons:[['Extra page','RM40'],['Bilingual (BM / EN)','RM50'],['Extra revision','RM30'],['Domain setup help','RM40'],['Maintenance','RM30–RM80 / month']],
     note:'Domain and hosting billed separately. 48-hour turnaround on Kitty Starter once materials are ready.'
