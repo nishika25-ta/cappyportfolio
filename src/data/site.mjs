@@ -20,7 +20,7 @@ export const services = [
   {
     id:'websites', title:'Websites', label:'Websites for local businesses.', short:'From RM249. Free basic SEO included.',
     description:'Mobile-ready websites for shops, cafés, and small businesses. Free basic SEO included in every package.',
-    from:249, color:'butter', icon:'code', artwork:'/artwork/websites.webp', sheet:'/artwork/web-price.webp',
+    from:249, color:'butter', icon:'code', artwork:'/artwork/websites.webp?v=90fb2098', sheet:'/artwork/web-price.webp',
     packages:[
       {name:'Kitty Starter',price:249,description:'Clean 1-page site to get online fast.',features:['Free basic SEO setup','1-page responsive website','Business details, services & contact','WhatsApp enquiry button','1 revision round','48-hour turnaround after materials received']},
       {name:'Mochi Business',price:329,description:'Multi-page site for growing businesses.',features:['Up to 4 responsive pages','Custom branding & layout','Service/product showcase + enquiry','Free basic SEO setup','2 revision rounds']},
